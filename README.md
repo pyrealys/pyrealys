@@ -10,6 +10,14 @@ J’aide les artisans à suivre leurs demandes de devis, de la première visite 
 
 [Essayer le calculateur de marge](https://www.pyrealys.fr/crm-artisans#simulateur) sur un devis fictif. Modifiez le nombre d’heures et voyez le résultat en euros et en pourcentage. Les calculs restent dans votre navigateur. [Consulter le code de la démo](https://github.com/pyrealys/marge-chantier).
 
+## Sites web et CRM en Occitanie
+
+Je me déplace chez les professionnels autour de Toulouse et je travaille à distance dans toute l’Occitanie.
+
+- [Indépendants](https://www.pyrealys.fr/site-internet-independants) — préciser les prestations et recueillir les informations utiles avant un premier appel.
+- [Commerces de proximité](https://www.pyrealys.fr/site-internet-commerce-local) — présenter la boutique et organiser les demandes de retrait.
+- [PME](https://www.pyrealys.fr/crm-sur-mesure-pme) — répartir les demandes par secteur et suivre les devis à relancer.
+
 [Découvrir Pyrealys et demander un rappel](https://www.pyrealys.fr/)
 
 Pour un projet à Toulouse ou dans les environs, [voici comment préparer notre premier rendez-vous](https://www.pyrealys.fr/agence-web-artisans-toulouse).
