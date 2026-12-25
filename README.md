@@ -1,4 +1,4 @@
-# Corentin Ranque · Pyrealys
+# Pyrealys
 
 J’aide les artisans à suivre leurs demandes de devis, de la première visite sur leur site jusqu’à la fin du chantier. Je travaille à Toulouse, en Haute-Garonne, dans le Tarn et en Tarn-et-Garonne.
 
